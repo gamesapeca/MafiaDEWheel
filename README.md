@@ -1,5 +1,6 @@
 # MafiaDEWheel — Steering Wheel, Force Feedback & Manual Transmission for Mafia: Definitive Edition
 
+<img src="docs/social-preview.png" alt="MafiaDEWheel — steering wheel support, physics-based force feedback and a realistic manual transmission for Mafia: Definitive Edition" width="100%">
 A native C++ mod (x64 ASI plugin) that adds full steering wheel support to **Mafia: Definitive Edition**: DirectInput wheels, pedals and H-shifters, physics-based force feedback, 1:1 steering, and a realistic manual transmission with a progressive clutch — built for the game's 1930s cars, with no modern driving assists.
 
 > **Status: v0.9.0 (beta).** The mod is fully playable and in daily use by the author. It is not 1.0 yet: the driving behaviour of some cars is still being refined, car by car.
